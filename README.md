@@ -36,6 +36,13 @@ Then you can upload the program via:
 ```bash
 make deploy
 ```
+If avrdude complains about the programmer not responding, your board might have
+the old bootloader.  
+If this happens to be the case, just run:
+
+```bash
+make deploy_old
+```
 
 ## References
 
